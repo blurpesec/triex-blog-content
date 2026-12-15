@@ -16,9 +16,9 @@ image: /coin-trading-discover.png
 
 ---
 
-Until now, every trade on Trinary Exchange was an item changing hands for CRED. Fuel for CRED, ore for CRED, Building Foam for CRED. But CRED isn't the only currency in the Trinary. Players hold EVE, they hold SUI, and some tribes are already thinking about [currencies of their own](https://trinary.exchange/posts/designing-a-tribe-currency?utm_source=blog__coin_trading_announcement&utm_campaign=coin_trading). There was just nowhere to trade them.
+Until now, every trade on Trinary Exchange was an item changing hands for CRED. Fuel for CRED, ore for CRED, Building Foam for CRED. But CRED isn't the only currency in the Trinary. Players hold EVE, they hold SUI, and some tribes are already thinking about [currencies of their own](https://trinary.exchange/posts/designing-a-tribe-currency). There was just nowhere to trade them.
 
-**[Currencies](https://trinary.exchange/currencies?utm_source=blog__coin_trading_announcement&utm_campaign=coin_trading)** fixes that. It's a full order-book exchange for coins, built into the same app you already trade items on. Here's what's live.
+**[Currencies](https://trinary.exchange/currencies)** fixes that. It's a full order-book exchange for coins, built into the same app you already trade items on. Here's what's live.
 
 ## Discover Every Currency
 
@@ -50,7 +50,7 @@ A few things worth knowing:
 - **Two markets at launch** - **EVE/CRED** and **SUI/CRED** are open now.
 - **currency-to-currency swaps route through CRED** - Want to go from EVE straight to SUI? Pick both currencies and the swap routes through CRED in a single transaction. You don't need to trade twice.
 - **Fees are shown up front** - Coin markets launch at 1.10% to take liquidity and 0.90% to make it, and every order shows its fee before you place it. A limit order holds back a small **fee buffer** at the taker rate in case it fills immediately. If it rests on the book instead, the buffer stays in your trading account.
-- **Currency trades count toward your fee tier** - Trades run through your trading account, so they build your [fee tier](https://trinary.exchange/posts/trinary-exchange-in-cycle-7?utm_source=blog__coin_trading_announcement&utm_campaign=coin_trading) the same way item trades do. Don't have a trading account yet? Your first trade creates one.
+- **Currency trades count toward your fee tier** - Trades run through your trading account, so they build your [fee tier](https://trinary.exchange/posts/trinary-exchange-in-cycle-7) the same way item trades do. Don't have a trading account yet? Your first trade creates one.
 - **Your orders stay in view** - Open limit orders appear right under the trade form, so you can see what's resting without leaving the page.
 
 ## Every Order, Every Trade, Out in the Open
@@ -75,7 +75,7 @@ Running a tribe currency, a loyalty token, or a currency for your syndicate's ec
 
 ## Get Started
 
-Currency trading is live on [trinary.exchange/currencies](https://trinary.exchange/currencies?utm_source=blog__coin_trading_announcement&utm_campaign=coin_trading) now.
+Currency trading is live on [trinary.exchange/currencies](https://trinary.exchange/currencies) now.
 
 1. **Browse the currencies** - Open **Currencies** and check prices, supply, and contract facts on the **Discover** tab.
 2. **Make your first trade** - Click a currency, pick **Market** to trade now or **Limit** to name your price, and sign.

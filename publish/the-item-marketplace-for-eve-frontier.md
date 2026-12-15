@@ -64,4 +64,4 @@ _Point your Storage Unit at `trinary.exchange` or watch [this demo video](https:
 ---
 
 To learn more:
-[Read our FAQ](https://trinary.exchange/posts/faq?utm_source=blog__announcement_testnet_launch&utm_campaign=prelaunch) 
+[Read our FAQ](https://trinary.exchange/posts/faq) 
