@@ -9,6 +9,10 @@ date: November 9th, 2025
 author: Hecate
 image: /currencies.svg
 ---
+> To run the treasury that would hold a tribe currency, with teams, budgets and
+> approvals, see [Armature](https://armature.network), our sister site for EVE Frontier
+> tribe management.
+
 ## The Currency Design Compass for EVE Frontier Tribe Economics
 
 ![tribal currency design matrix](/tribal-currency-design-matrix.png)
